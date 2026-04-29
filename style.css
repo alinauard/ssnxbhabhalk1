@@ -1,0 +1,109 @@
+/* Общие стили */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    color: #3f3f3f;
+    overflow-x: hidden;
+}
+
+/* Контейнер для всего контента */
+.container {
+    text-align: center;
+    padding: 50px;
+}
+
+/* Стили для первого экрана */
+.first-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.header {
+    font-size: 4em;
+    margin-bottom: 30px;
+    color: #ff3d7f;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: 'Russo One', sans-serif;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.test-button {
+    width: 280px;
+    height: 280px;
+    background: url('https://i.ibb.co/tMJxgRhC/photo-2026-04-29-17-56-13.jpg') center/cover;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.test-button:active {
+    transform: scale(0.95);
+}
+
+.progress-bar {
+    width: 0;
+    height: 8px;
+    background-color: #ff3d7f;
+    margin-top: 30px;
+    border-radius: 5px;
+    transition: width 3s ease-in-out;
+}
+
+/* Стили для второго экрана */
+.second-screen {
+    display: none;
+    padding: 50px 0;
+}
+
+.allergen-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.allergen-list li {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    width: 160px;
+}
+
+.allergen-list li:hover {
+    transform: translateY(-10px);
+}
+
+.allergen-list img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.percent {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff3d7f;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
